@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "discodbot_united"
+version = "0.1.0"
+description = "Discord Bot Example"
+authors = ["Your Name <you@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+discord.py = "^2.3.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
