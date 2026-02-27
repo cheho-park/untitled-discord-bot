@@ -1,8 +1,8 @@
 [tool.poetry]
-name = "discodbot_united"
+name = "untitled-discord-bot"
 version = "0.1.0"
-description = "Discord Bot Example"
-authors = ["Your Name <you@example.com>"]
+description = "Untitled | everything you need, nothing decided"
+authors = ["Park Cheho <cheho@users.noreply.github.com>"]
 
 [tool.poetry.dependencies]
 python = "^3.10"
